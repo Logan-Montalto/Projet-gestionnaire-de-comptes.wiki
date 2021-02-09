@@ -1,2 +1,2 @@
 # Gestionnaire de Comptes
-Pour notre cours de Développement Informatique III, 
+Notre groupe de projet se compose de 4 élèves de 2ème année en Technologie de l'informatique : Louis Bauchau, Dodie Basnet, Liam Beaufils et Logan Montalto.
