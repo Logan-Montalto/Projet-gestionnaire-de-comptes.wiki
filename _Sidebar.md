@@ -2,9 +2,9 @@
 ### Accueil
 * [Home]()
 * [Présentation et Maquette]()
+* [Organisation]()
 * [Client et Interactions]()
-* [Organisation et Outils]()
-### CdC et Diagrammes
+### Outils
 * [User Stories]()
 * [Cahier des Charges]()
 * [Diagramme UML]()
