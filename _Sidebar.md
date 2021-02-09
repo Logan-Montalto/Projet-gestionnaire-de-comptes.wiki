@@ -2,7 +2,7 @@
 ### Accueil
 * [Home]()
 * [Présentation et Maquette](https://github.com/Logan-Montalto/Projet-gestionnaire-de-comptes/wiki/Pr%C3%A9sentation-et-Maquette)
-* [Organisation]()
+* [Organisation](https://github.com/Logan-Montalto/Projet-gestionnaire-de-comptes/wiki/Organisation)
 * [Client et Interactions]()
 ### Cahier des charges et Diagrammes 
 * [User Stories]()
