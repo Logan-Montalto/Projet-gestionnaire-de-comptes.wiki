@@ -3,6 +3,6 @@
 * [Home]()
 * [Organisation et Outils]()
 ### CdC et Diagrammes
-* [Cahier des Charges et Diagrammes]()
+* [Cahier des Charges]()
 * [Diagramme UML]()
 * [Diagramme d'Architecture]()
