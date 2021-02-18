@@ -6,7 +6,7 @@ fan de jeux vidéo, possédant plusieurs comptes sur plusieurs jeux, de plus le 
 # Interactions:
 
  09/02/21 :
-Appel discord, premier contact + compréhension de ses besoins + prise de note (! site web simple et claire).
+Appel discord, premier contact + compréhension de ses besoins + prise de note (site web simple et claire).
 
 
  16/02/21 :
