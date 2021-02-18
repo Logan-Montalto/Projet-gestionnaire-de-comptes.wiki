@@ -1,0 +1,1 @@
+<p align="right">[[img/ephec.png]]</p>
