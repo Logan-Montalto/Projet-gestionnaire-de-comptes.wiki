@@ -8,3 +8,4 @@ La cible première de notre projet est Mr.Salhi, de plus celui-ci visera princip
 
 # Maquette
 
+<p align="center">[[img/maquette.png]]</p>
