@@ -8,11 +8,11 @@
 - Accéder à son compte (profil)
 - Formulaire de connexion 
 - Formulaire d'inscription
-
+<br><br/>
 - Connexion à Spotify
 - Accéder à toutes ses playlists
 - L'utilisation de widget Spotify
-
+<br><br/>
 - Ajout d'application associée
-
+<br><br/>
 - Possibilité de description/note pour chaque compte
