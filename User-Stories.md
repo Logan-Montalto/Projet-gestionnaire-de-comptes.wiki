@@ -4,7 +4,7 @@
 - Liste de compte associer à un jeu
 - Ajout de compte (jeux)
 - Suppression de compte (jeux)
-<br><br/>
+<br>
 - Accéder à son compte (profil)
 - Formulaire de connexion 
 - Formulaire d'inscription
