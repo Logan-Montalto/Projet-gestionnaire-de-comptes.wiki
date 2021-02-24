@@ -5,6 +5,7 @@
 - Ajout de compte (jeux)
 - Suppression de compte (jeux)
 <br><br/>
+- Modifier les données de compte (jeux)
 - Accéder à son compte (profil)
 - Formulaire de connexion 
 - Formulaire d'inscription
