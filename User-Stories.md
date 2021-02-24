@@ -7,15 +7,15 @@
 - **US- 6** : `Suppression de compte (jeux)` : En tant qu'utilisateur du programme, j'aimerais pouvoir retirer des comptes liés à un jeu dans le but de gérer mes comptes plus efficacement.
 <br><br/>
 ## Importance : élevée
-- **US- 7** : Modifier les données de compte (jeux)
-- **US- 8** : Accéder à son compte (profil)
-- **US- 9** : Formulaire de connexion 
-- **US- 10** : Formulaire d'inscription
+- **US- 7** : `Modifier les données de compte (jeux)` : 
+- **US- 8** : `Accéder à son compte (profil)` : 
+- **US- 9** : `Formulaire de connexion` : 
+- **US- 10** : `Formulaire d'inscription` : 
 <br><br/>
 ## Importance : Moyenne
-- **US- 11** : Connexion à Spotify
-- **US- 12** : Accéder à toutes ses playlists
-- **US- 13** : L'utilisation de widget Spotify
+- **US- 11** : `Connexion à Spotify` : 
+- **US- 12** : `Accéder à toutes ses playlists` : 
+- **US- 13** : `L'utilisation de widget Spotify` : 
 <br><br/>
 ## Importance : Faible
 - **US- 14** : `Ajout d'application associée` : En tant qu'utilisateur du programme, j'aimerais ajouter, associer des applications à notre site web afin d'avoir plus d'accès aux applications souvent utilisées.
