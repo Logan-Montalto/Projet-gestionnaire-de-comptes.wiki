@@ -1,3 +1,1 @@
 - React <br><br/>
-- Node JS <br><br/>
-- View
