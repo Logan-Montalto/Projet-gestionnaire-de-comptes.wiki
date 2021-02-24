@@ -6,6 +6,6 @@ Le projet à pour objectif principal de répondre aux demandes de notre client A
 
 La cible première de notre projet est Mr.Salhi, de plus celui-ci visera principalement les joueurs possédant une  multitude de comptes.
 
-# Maquette
+# Maquettes
 
 <p align="center">[[img/maquette.png]]</p>
