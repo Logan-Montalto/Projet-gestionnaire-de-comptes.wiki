@@ -1,5 +1,5 @@
 ## Importance : Très élevée
-- **US- 1** : Liste de jeux : En tant qu'utilisateur du programme, j'aimerais pouvoir accéder a une liste de jeux afin de pouvoir rajouter des comptes liés à ces jeux. Cette liste doit être tout le temps accessible, visible et dynamique. Les jeux dans cette liste doivent être aussi cliquables. 
+- **US- 1** : `Liste de jeux` : En tant qu'utilisateur du programme, j'aimerais pouvoir accéder a une liste de jeux afin de pouvoir rajouter des comptes liés à ces jeux. Cette liste doit être tout le temps accessible, visible et dynamique. Les jeux dans cette liste doivent être aussi cliquables. 
 - **US- 2** : Ajout de jeux : En tant qu'utilisateur du programme, j'aimerais pouvoir ajouter des jeux dans la liste de jeux dans le but de pouvoir rajouter des comptes. 
 - **US- 3** : Suppression de jeux : En tant qu'utilisateur du programme, j'aimerais pouvoir retirer des jeux dans la liste de jeux dans le but de pouvoir gérer plus efficacement ma liste de jeux.
 - **US- 4** : Liste de comptes associés à un jeu : En tant qu'utilisateur du programme, j'aimerais lier des comptes au jeux correspondant afin de garder une trace de tout mes comptes et rendre l'utilisation de ces comptes plus efficace.
