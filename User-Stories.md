@@ -6,7 +6,7 @@
 - **US- 5** : `Ajout de compte (jeux)` : En tant qu'utilisateur du programme, j'aimerais pouvoir ajouter des comptes à un jeu lié pour facilité l'utilisation du compte.
 - **US- 6** : `Suppression de compte (jeux)` : En tant qu'utilisateur du programme, j'aimerais pouvoir retirer des comptes liés à un jeu dans le but de gérer mes comptes plus efficacement.
 <br><br/>
-## Importance : élevée
+## Importance : Elevée
 - **US- 7** : `Modifier les données de compte (jeux)` : En tant qu'utilisateur du programme, j'aimerais avoir la possibilité de mettre à jour sur le site web mes données modifiées sur mes jeux afin de pouvoir être à jour sur le site.
 - **US- 8** : `Accéder à son compte (profil)` : En tant qu'utilisateur du programme,  j'aimerais accéder à mon profil afin de voir mes informations personnelles.
 - **US- 9** : `Formulaire de connexion` : En tant qu'utilisateur du programme, j'aimerais un formulaire de connexion si étant déjà inscrit sur le site web, afin de facilité et permettre la récupération des données de l'utilisateur.
