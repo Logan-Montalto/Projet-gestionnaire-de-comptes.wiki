@@ -3,7 +3,7 @@
 - **US- 2** : Ajout de jeux : En tant qu'utilisateur du programme, j'aimerais pouvoir ajouter des jeux dans la liste de jeux dans le but de pouvoir rajouter des comptes. 
 - **US- 3** : Suppression de jeux : En tant qu'utilisateur du programme, j'aimerais pouvoir retirer des jeux dans la liste de jeux dans le but de pouvoir gérer plus efficacement ma liste de jeux.
 - **US- 4** : Liste de comptes associés à un jeu : En tant qu'utilisateur du programme, j'aimerais lier des comptes au jeux correspondant afin de garder une trace de tout mes comptes et rendre l'utilisation de ces comptes plus efficace.
-- Ajout de compte (jeux)
+- **US- 5** : Ajout de compte (jeux) : En tant qu'utilisateur du programme, j'aimerais pouvoir ajouter des comptes à un jeu lié pour facilité l'utilisation du compte.
 - Suppression de compte (jeux)
 <br><br/>
 ## Importance : élevée
