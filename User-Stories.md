@@ -18,6 +18,6 @@
 - L'utilisation de widget Spotify
 <br><br/>
 ## Importance : Faible
-- Ajout d'application associée
-- Possibilité de description/note pour chaque compte
-- **US- 16** : Réinitialisation du mot de passe : En tant qu'utilisateur du programme, j'aimerais avoir la possibilité de réinitialiser mon mot de passe du compte du site web afin de permettre une meilleure sécurité de mon compte.
+- **US- 14** : `Ajout d'application associée` : En tant qu'utilisateur du programme, j'aimerais ajouter, associer des applications à notre site web afin d'avoir plus d'accès aux applications souvent utilisées.
+- **US- 15** : `Possibilité de description/note pour chaque compte` : 
+- **US- 16** : `Réinitialisation du mot de passe` : En tant qu'utilisateur du programme, j'aimerais avoir la possibilité de réinitialiser mon mot de passe du compte du site web afin de permettre une meilleure sécurité de mon compte.
