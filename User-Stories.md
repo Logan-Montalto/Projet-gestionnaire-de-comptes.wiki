@@ -17,6 +17,6 @@
 - Accéder à toutes ses playlists
 - L'utilisation de widget Spotify
 <br><br/>
-Importance : Faible
+## Importance : Faible
 - Ajout d'application associée
 - Possibilité de description/note pour chaque compte
