@@ -9,3 +9,6 @@ La cible première de notre projet est Mr.Salhi, de plus celui-ci visera princip
 # Maquettes
 
 <p align="center">[[img/maquette.png]]</p>
+
+
+<p align="center">[[img/maquette_acceuille.png]]</p>
