@@ -1,1 +1,2 @@
-- PHP : langage facile à apprendre, 
+- PHP : langage facile à apprendre, pour faire appel depuis une page web a une base de données.
+- Symfony : 
