@@ -1,2 +1,1 @@
-- PHP : langage facile à apprendre, pour faire appel depuis une page web a une base de données.
-- Symfony : 
+- Symfony : puissant framework PHP, il offre une grande flexibilité, il y a une grande communauté derrière, de la documentation forum etc... 
